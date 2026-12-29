@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "We just got possession of our 3BHK and coordinating with local carpenters and furniture shops while working IT hours is an absolute nightmare. A tool that keeps our actual dimensions and lets us check physical swatches first solves our biggest planning bottleneck.",
+  "objection": "Who fixes a broken hinge, peeling laminate, or mismatched rug 3 months after delivery?",
+  "would_change_my_mind": "A cast-iron escrow payment structure and a guaranteed 1-year service warranty backed directly by Chaukath for all partner work.",
+  "price_too_cheap": 199,
+  "price_cheap": 499,
+  "price_expensive": 1499,
+  "price_too_expensive": 3000
+}

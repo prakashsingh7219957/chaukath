@@ -1,0 +1,13 @@
+{
+  "id": "P013",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "trust",
+  "reason": "I'm about to take possession of a new flat and need to furnish multiple rooms, but I refuse to buy expensive furniture online without checking the wood and fabric swatches in person.",
+  "objection": "AI renders often look unrealistic or show furniture that does not actually fit my real flat corner or sockets.",
+  "would_change_my_mind": "",
+  "price_too_cheap": 99,
+  "price_cheap": 299,
+  "price_expensive": 999,
+  "price_too_expensive": 2000
+}

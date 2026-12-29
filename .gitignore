@@ -1,0 +1,39 @@
+# Environment secrets & local runtime data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+ngrok.yml
+
+# Backend & user uploads / private QA reports
+backend/uploads/
+uploads/
+qa_reports/
+__pycache__/
+*.py[cod]
+*.sqlite3
+.pytest_cache/
+.venv/
+venv/
+*.log
+
+# Flutter / Dart / Android builds
+frontend/build/
+frontend/.dart_tool/
+frontend/.flutter-plugins*
+frontend/.packages
+frontend/pubspec.lock
+frontend/android/.gradle/
+frontend/android/local.properties
+frontend/android/key.properties
+*.apk
+*.aab
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

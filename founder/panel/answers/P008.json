@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I earn a lot, but I am very skeptical of apps taking commissions when I have my trusted local carpenter. Plus, I don't believe an app can truly show how paint or furniture color looks in my room's actual daylight.",
+  "objection": "What happens if paint color looks completely different in my room's daylight than on my phone screen?",
+  "would_change_my_mind": "If I could see physical, life-sized mockups in a local showroom near me using my exact room dimensions before paying a single rupee.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 499,
+  "price_too_expensive": 2000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "trust",
+  "reason": "I refuse to buy high-ticket furniture or wood finishes without checking real swatches, and Chaukath's physical swatch check and showroom pass directly solve my fear of colors looking completely different under real daylight.",
+  "objection": "What happens if paint color looks completely different in my room's daylight than on my phone screen?",
+  "would_change_my_mind": "",
+  "price_too_cheap": 99,
+  "price_cheap": 299,
+  "price_expensive": 999,
+  "price_too_expensive": 2500
+}

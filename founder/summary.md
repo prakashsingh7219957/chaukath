@@ -1,0 +1,9 @@
+# Executive Summary — Chaukath (India)
+
+Chaukath is an AI-first conversational home design and local multi-seller marketplace for India — turning a homeowner's room photo into grounded Before/After previews, exact lighting-preserved `#RRGGBB` paint checks, fit-checked local showroom products, and milestone-protected execution without owning warehouses.
+
+- **Computed Business Plan Verdict (base 10% take rate):** **`NOT YET`** — Year 1 loses **`-₹5,06,400`** (`-₹7,06,400` after `₹2,00,000` startup), needing **`₹8,56,160`** cash to survive; **HOWEVER**, raising the blended take rate from **10% → 15%** (still below Pepperfry's 15–35% & Urban Ladder's ~30%) flips Year 1 to **`+₹9,63,600`** profit with **Month 10 payback** and **2 orders/day break-even**.
+- **Board Verdict:** `2 FUND IF · 1 PASS` (**Avg `3.7 / 10`**) — all three lenses flagged **offline showroom leakage**, **uncontrolled seller QC without hubs/escrow**, **10% margin insufficiency**, and **feature bloat** as killers.
+- **Consumer Panel (`20` simulated Indian buyers):** **`8 buy · 12 pass (40%)`** — strong pull from **Time-poor IT couples (75%)**, **Touch-and-feel skeptics (67% — liked swatch pass!)**, and **Budget renters (60%)**; **0%** from carpenter loyalists & deal hunters; **12/12 passes cited `trust`** (accountability, physical inspection, warranty).
+- **Biggest Risk:** High-ticket buyers touch the sofa at a local store, then pay the retailer directly via UPI to dodge the platform fee — or get burned by poor foam/finish with no warehouse/escrow behind Chaukath.
+- **What Must Happen This Week:** Stop adding app features. Connect **SMS OTP + Escrow payments**, move **B2B onboarding out of the consumer app**, and **personally audit 15 local showrooms** in **1 Bengaluru/NCR corridor** (offering a **₹499 refundable Swatch Box + 70/30 escrow video-QC SLA**).

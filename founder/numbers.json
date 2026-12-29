@@ -1,0 +1,29 @@
+{
+  "business": "Chaukath (India Marketplace — 1-City Beachhead)",
+  "currency": "INR",
+  "unit": "completed room order (₹40k GMV)",
+  "price": 4000,
+  "days_per_month": 30,
+  "variable": [
+    { "item": "Payment gateway / escrow fee (~2% of ₹40,000 GMV)", "cost": 800 },
+    { "item": "AWS Bedrock AI inference (incl. ~8 free planners per buyer)", "cost": 450 },
+    { "item": "Physical swatch box & local courier (amortized)", "cost": 350 },
+    { "item": "Pre-dispatch QC verification & defect/snag reserve", "cost": 600 },
+    { "item": "SMS / WhatsApp OTP & notifications (amortized)", "cost": 40 }
+  ],
+  "fixed_monthly": [
+    { "item": "Field onboarding / QC coordinators (2 × ₹35,000)", "cost": 70000 },
+    { "item": "Cloud, Postgres hosting, domain & dev tools", "cost": 15000 },
+    { "item": "Accounting, legal & support retainer", "cost": 20000 },
+    { "item": "Hyperlocal marketing & society activation baseline", "cost": 45000 }
+  ],
+  "startup": [
+    { "item": "Company registration, GST, T&C & escrow setup", "cost": 45000 },
+    { "item": "100 physical wood / fabric / paint swatch kits", "cost": 60000 },
+    { "item": "Field onboarding for first 25 local showrooms", "cost": 50000 },
+    { "item": "Initial apartment-society launch pilot spend", "cost": 45000 }
+  ],
+  "plan_per_day": 4.0,
+  "ramp_per_day": [0.2, 0.4, 0.7, 1.0, 1.4, 1.8, 2.2, 2.6, 3.0, 3.4, 3.8, 4.0],
+  "capacity_per_day": 6.0
+}

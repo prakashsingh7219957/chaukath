@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I cannot spend tens of thousands on a sofa or carpet without touching the fabric and feeling the wood quality in person at our local carpenter or hardware shop.",
+  "objection": "Skeptical of app commissions and visual apps when I can't touch the material or trust an online tool over our family carpenter and known local store.",
+  "would_change_my_mind": "If I could actually visit a trusted local physical showroom near me first and verify the exact materials before any money goes through an app.",
+  "price_too_cheap": 100,
+  "price_cheap": 299,
+  "price_expensive": 999,
+  "price_too_expensive": 2000
+}

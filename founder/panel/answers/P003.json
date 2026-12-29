@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I earn well, but as a touch-and-feel skeptic, I wouldn't trust a platform that has no warehouse when buying furniture or major room finishes without touching the actual swatches first.",
+  "objection": "What if the local seller sends inferior wood, delayed delivery, or damages my walls — who takes responsibility if Chaukath holds no warehouse?",
+    "would_change_my_mind": "Guaranteed full liability and execution responsibility by Chaukath directly, plus doorstep physical swatch delivery before booking.",
+  "price_too_cheap": 199,
+  "price_cheap": 499,
+  "price_expensive": 1500,
+  "price_too_expensive": 3000
+}

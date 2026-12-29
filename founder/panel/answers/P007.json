@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Since I can plan my rented 2BHK room using my actual photo and then book a physical swatch check before spending thousands, it solves my exact skepticism about buying sight-unseen.",
+  "objection": "Will the local showrooms actually honor the platform's swatches and quotes when I visit in person?",
+  "would_change_my_mind": "",
+  "price_too_cheap": 100,
+  "price_cheap": 300,
+  "price_expensive": 999,
+  "price_too_expensive": 2000
+}

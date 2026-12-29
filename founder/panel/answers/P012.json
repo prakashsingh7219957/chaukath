@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I am not paying a platform margin when I can easily take the AI concept straight to my local carpenter or showroom to check swatches in person.",
+  "objection": "Why shouldn't I just bypass the app and take the AI idea to my local showroom or carpenter directly to avoid paying Chaukath's margin?",
+  "would_change_my_mind": "Guaranteed price matching with local showrooms and verified end-to-end execution accountability so I don't get caught between the app and the vendor.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 499,
+  "price_too_expensive": 499
+}

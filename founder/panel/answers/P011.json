@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Since I earn well and want to refresh my rented flat without moving everything, getting exact paint colors and 3D fit checks on my actual room photos before spending is brilliant.",
+  "objection": "Who fixes a broken hinge, peeling laminate, or mismatched rug 3 months after delivery?",
+  "would_change_my_mind": "A solid, iron-clad warranty backed by the local physical showroom I visited.",
+  "price_too_cheap": 99,
+  "price_cheap": 299,
+  "price_expensive": 999,
+  "price_too_expensive": 2500
+}

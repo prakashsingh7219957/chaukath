@@ -1,0 +1,13 @@
+{
+  "id": "P016",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I've been burned by online home renovation platforms before and I cannot spend thousands without touching the fabric and wood quality in person.",
+  "objection": "Lack of physical touch and feel for expensive items like sofas and carpets, plus fear of turnkey delays similar to my Livspace experience.",
+  "would_change_my_mind": "A physical experience center nearby where I can touch the actual furniture and review vetted local partner showrooms before paying.",
+  "price_too_cheap": 100,
+  "price_cheap": 299,
+  "price_expensive": 999,
+  "price_too_expensive": 2500
+}

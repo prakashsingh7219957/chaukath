@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "convenience",
+  "reason": "Since we both work demanding corporate tech hours, having a tool that accurately preserves our actual room lighting and dimensions without needing fancy LiDAR on our mid-range Androids saves us massive weekend running around.",
+  "objection": "What happens if paint color looks completely different in my room's daylight than on my phone screen?",
+  "would_change_my_mind": "A guaranteed physical swatch check or physical sample kit that arrives before final commitment.",
+  "price_too_cheap": 199,
+  "price_cheap": 499,
+  "price_expensive": 1999,
+  "price_too_expensive": 4999
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "I'd rather rely on my family carpenter and local hardware shop than trust an app commission when refreshing my living room.",
+  "objection": "AI renders often look unrealistic or show furniture that does not actually fit my real flat corner or sockets.",
+  "would_change_my_mind": "Seeing verified local customer references from my exact apartment complex or colony who used it successfully.",
+  "price_too_cheap": 100,
+  "price_cheap": 250,
+  "price_expensive": 999,
+  "price_too_expensive": 2000
+}

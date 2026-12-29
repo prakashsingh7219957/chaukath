@@ -1,0 +1,30 @@
+{
+  "business": "Chaukath",
+  "target": "Indian urban homeowners & renters (26-48) furnishing or refreshing a 2BHK/3BHK flat in Tier-1/Tier-2 cities, spending ₹25k–₹1.5L per room or ₹4L–₹12L for a flat",
+  "segments": [
+    { "name": "New flat owner (2BHK/3BHK possession)", "share": 0.40, "income": [1200000, 3500000] },
+    { "name": "Room refresher (living/study/paint)", "share": 0.35, "income": [800000, 2200000] },
+    { "name": "Budget renter (removable upgrades)", "share": 0.25, "income": [500000, 1400000] }
+  ],
+  "behaviours": [
+    { "name": "Touch-and-feel skeptic", "share": 0.30, "how": "Refuses to buy a ₹30k+ sofa or wood finish without sitting on it or checking real fabric/wood swatches in person." },
+    { "name": "Livspace-burned researcher", "share": 0.20, "how": "Read negative Reddit/Google reviews about turnkey delays and unresponsive PMs; compares 3 quotes carefully." },
+    { "name": "Local carpenter loyalist", "share": 0.20, "how": "Trusts family carpenter/known hardware shop; skeptical of app commissions." },
+    { "name": "Time-poor IT/corporate couple", "share": 0.20, "how": "Will pay a fair fee for predictable timelines, exact measurements, and one verified workflow." },
+    { "name": "Deal hunter", "share": 0.10, "how": "Uses app for free AI preview, then tries to negotiate directly with the local showroom offline for 10% cash discount." }
+  ],
+  "objections": [
+    "I cannot spend ₹40,000+ on a sofa or carpet without touching the fabric, wood quality, and cushion firmness in person.",
+    "What if the local seller sends inferior wood, delayed delivery, or damages my walls — who takes responsibility if Chaukath holds no warehouse?",
+    "AI renders often look unrealistic or show furniture that does not actually fit my real flat corner or sockets.",
+    "Why shouldn't I just take the free AI idea to my local showroom/carpenter directly to avoid paying Chaukath's margin?",
+    "What happens if paint color looks completely different in my room's daylight than on my phone screen?",
+    "Who fixes a broken hinge, peeling laminate, or mismatched rug 3 months after delivery?"
+  ],
+  "habits": [
+    "Uses a mid-range Android phone without LiDAR (e.g., Redmi, OnePlus, Samsung A/M series).",
+    "Checks reviews on Google Maps and Reddit before spending over ₹20,000.",
+    "Shares room photos and quotes on WhatsApp with spouse/parents before approving.",
+    "Counts 2x2 ft floor tiles when unsure of exact wall length."
+  ]
+}

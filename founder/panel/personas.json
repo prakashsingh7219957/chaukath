@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Finn",
+  "age": 41,
+  "segment": "Budget renter (removable upgrades)",
+  "income": 1186000,
+  "behaviour": "Time-poor IT/corporate couple",
+  "behaviour_how": "Will pay a fair fee for predictable timelines, exact measurements, and one verified workflow.",
+  "objection": "What happens if paint color looks completely different in my room's daylight than on my phone screen?",
+  "habit": "Uses a mid-range Android phone without LiDAR (e.g., Redmi, OnePlus, Samsung A/M series)."
+ },
+ {
+  "id": "P002",
+  "name": "Callum",
+  "age": 45,
+  "segment": "New flat owner (2BHK/3BHK possession)",
+  "income": 1886000,
+  "behaviour": "Livspace-burned researcher",
+  "behaviour_how": "Read negative Reddit/Google reviews about turnkey delays and unresponsive PMs; compares 3 quotes carefully.",
+  "objection": "Who fixes a broken hinge, peeling laminate, or mismatched rug 3 months after delivery?",
+  "habit": "Checks reviews on Google Maps and Reddit before spending over ₹20,000."
+ },
+ {
+  "id": "P003",
+  "name": "Lina",
+  "age": 29,
+  "segment": "Room refresher (living/study/paint)",
+  "income": 1323000,
+  "behaviour": "Touch-and-feel skeptic",
+  "behaviour_how": "Refuses to buy a ₹30k+ sofa or wood finish without sitting on it or checking real fabric/wood swatches in person.",
+  "objection": "What if the local seller sends inferior wood, delayed delivery, or damages my walls — who takes responsibility if Chaukath holds no warehouse?",
+  "habit": "Uses a mid-range Android phone without LiDAR (e.g., Redmi, OnePlus, Samsung A/M series)."
+ },
+ {
+  "id": "P004",
+  "name": "Hana",
+  "age": 44,
+  "segment": "New flat owner (2BHK/3BHK possession)",
+  "income": 1946000,
+  "behaviour": "Local carpenter loyalist",
+  "behaviour_how": "Trusts family carpenter/known hardware shop; skeptical of app commissions.",
+  "objection": "I cannot spend ₹40,000+ on a sofa or carpet without touching the fabric, wood quality, and cushion firmness in person.",
+  "habit": "Uses a mid-range Android phone without LiDAR (e.g., Redmi, OnePlus, Samsung A/M series)."
+ },
+ {
+  "id": "P005",
+  "name": "Aisha",
+  "age": 36,
+  "segment": "Room refresher (living/study/paint)",
+  "income": 2030000,
+  "behaviour": "Local carpenter loyalist",
+  "behaviour_how": "Trusts family carpenter/known hardware shop; skeptical of app commissions.",
+  "objection": "AI renders often look unrealistic or show furniture that does not actually fit my real flat corner or sockets.",
+  "habit": "Checks reviews on Google Maps and Reddit before spending over ₹20,000."
+ },
+ {
+  "id": "P006",
+  "name": "Sana",
+  "age": 26,
+  "segment": "Room refresher (living/study/paint)",
+  "income": 1137000,
+  "behaviour": "Time-poor IT/corporate couple",
+  "behaviour_how": "Will pay a fair fee for predictable timelines, exact measurements, and one verified workflow.",
+  "objection": "What happens if paint color looks completely different in my room's daylight than on my phone screen?",
+  "habit": "Uses a mid-range Android phone without LiDAR (e.g., Redmi, OnePlus, Samsung A/M series)."
+ },
+ {
+  "id": "P007",
+  "name": "Ezra",
+  "age": 27,
+  "segment": "Budget renter (removable upgrades)",
+  "income": 1159000,
+  "behaviour": "Touch-and-feel skeptic",
+  "behaviour_how": "Refuses to buy a ₹30k+ sofa or wood finish without sitting on it or checking real fabric/wood swatches in person.",
+  "objection": "I cannot spend ₹40,000+ on a sofa or carpet without touching the fabric, wood quality, and cushion firmness in person.",
+  "habit": "Checks reviews on Google Maps and Reddit before spending over ₹20,000."
+ },
+ {
+  "id": "P008",
+  "name": "Owen",
+  "age": 29,
+  "segment": "Budget renter (removable upgrades)",
+  "income": 1094000,
+  "behaviour": "Local carpenter loyalist",
+  "behaviour_how": "Trusts family carpenter/known hardware shop; skeptical of app commissions.",
+  "objection": "What happens if paint color looks completely different in my room's daylight than on my phone screen?",
+  "habit": "Checks reviews on Google Maps and Reddit before spending over ₹20,000."
+ },
+ {
+  "id": "P009",
+  "name": "Jordan",
+  "age": 33,
+  "segment": "New flat owner (2BHK/3BHK possession)",
+  "income": 2414000,
+  "behaviour": "Touch-and-feel skeptic",
+  "behaviour_how": "Refuses to buy a ₹30k+ sofa or wood finish without sitting on it or checking real fabric/wood swatches in person.",
+  "objection": "What happens if paint color looks completely different in my room's daylight than on my phone screen?",
+  "habit": "Counts 2x2 ft floor tiles when unsure of exact wall length."
+ },
+ {
+  "id": "P010",
+  "name": "Farah",
+  "age": 31,
+  "segment": "Room refresher (living/study/paint)",
+  "income": 2100000,
+  "behaviour": "Deal hunter",
+  "behaviour_how": "Uses app for free AI preview, then tries to negotiate directly with the local showroom offline for 10% cash discount.",
+  "objection": "Who fixes a broken hinge, peeling laminate, or mismatched rug 3 months after delivery?",
+  "habit": "Checks reviews on Google Maps and Reddit before spending over ₹20,000."
+ },
+ {
+  "id": "P011",
+  "name": "Rosa",
+  "age": 34,
+  "segment": "Budget renter (removable upgrades)",
+  "income": 859000,
+  "behaviour": "Touch-and-feel skeptic",
+  "behaviour_how": "Refuses to buy a ₹30k+ sofa or wood finish without sitting on it or checking real fabric/wood swatches in person.",
+  "objection": "Who fixes a broken hinge, peeling laminate, or mismatched rug 3 months after delivery?",
+  "habit": "Shares room photos and quotes on WhatsApp with spouse/parents before approving."
+ },
+ {
+  "id": "P012",
+  "name": "Sara",
+  "age": 39,
+  "segment": "Room refresher (living/study/paint)",
+  "income": 2059000,
+  "behaviour": "Touch-and-feel skeptic",
+  "behaviour_how": "Refuses to buy a ₹30k+ sofa or wood finish without sitting on it or checking real fabric/wood swatches in person.",
+  "objection": "Why shouldn't I just take the free AI idea to my local showroom/carpenter directly to avoid paying Chaukath's margin?",
+  "habit": "Uses a mid-range Android phone without LiDAR (e.g., Redmi, OnePlus, Samsung A/M series)."
+ },
+ {
+  "id": "P013",
+  "name": "Sienna",
+  "age": 32,
+  "segment": "New flat owner (2BHK/3BHK possession)",
+  "income": 1717000,
+  "behaviour": "Touch-and-feel skeptic",
+  "behaviour_how": "Refuses to buy a ₹30k+ sofa or wood finish without sitting on it or checking real fabric/wood swatches in person.",
+  "objection": "AI renders often look unrealistic or show furniture that does not actually fit my real flat corner or sockets.",
+  "habit": "Uses a mid-range Android phone without LiDAR (e.g., Redmi, OnePlus, Samsung A/M series)."
+ },
+ {
+  "id": "P014",
+  "name": "Luca",
+  "age": 43,
+  "segment": "Room refresher (living/study/paint)",
+  "income": 1575000,
+  "behaviour": "Livspace-burned researcher",
+  "behaviour_how": "Read negative Reddit/Google reviews about turnkey delays and unresponsive PMs; compares 3 quotes carefully.",
+  "objection": "What happens if paint color looks completely different in my room's daylight than on my phone screen?",
+  "habit": "Checks reviews on Google Maps and Reddit before spending over ₹20,000."
+ },
+ {
+  "id": "P015",
+  "name": "Oscar",
+  "age": 25,
+  "segment": "New flat owner (2BHK/3BHK possession)",
+  "income": 1363000,
+  "behaviour": "Time-poor IT/corporate couple",
+  "behaviour_how": "Will pay a fair fee for predictable timelines, exact measurements, and one verified workflow.",
+  "objection": "Who fixes a broken hinge, peeling laminate, or mismatched rug 3 months after delivery?",
+  "habit": "Uses a mid-range Android phone without LiDAR (e.g., Redmi, OnePlus, Samsung A/M series)."
+ },
+ {
+  "id": "P016",
+  "name": "Rohan",
+  "age": 32,
+  "segment": "Budget renter (removable upgrades)",
+  "income": 561000,
+  "behaviour": "Livspace-burned researcher",
+  "behaviour_how": "Read negative Reddit/Google reviews about turnkey delays and unresponsive PMs; compares 3 quotes carefully.",
+  "objection": "I cannot spend ₹40,000+ on a sofa or carpet without touching the fabric, wood quality, and cushion firmness in person.",
+  "habit": "Shares room photos and quotes on WhatsApp with spouse/parents before approving."
+ },
+ {
+  "id": "P017",
+  "name": "Maya",
+  "age": 27,
+  "segment": "New flat owner (2BHK/3BHK possession)",
+  "income": 2383000,
+  "behaviour": "Local carpenter loyalist",
+  "behaviour_how": "Trusts family carpenter/known hardware shop; skeptical of app commissions.",
+  "objection": "AI renders often look unrealistic or show furniture that does not actually fit my real flat corner or sockets.",
+  "habit": "Counts 2x2 ft floor tiles when unsure of exact wall length."
+ },
+ {
+  "id": "P018",
+  "name": "Pablo",
+  "age": 31,
+  "segment": "Room refresher (living/study/paint)",
+  "income": 1555000,
+  "behaviour": "Deal hunter",
+  "behaviour_how": "Uses app for free AI preview, then tries to negotiate directly with the local showroom offline for 10% cash discount.",
+  "objection": "Who fixes a broken hinge, peeling laminate, or mismatched rug 3 months after delivery?",
+  "habit": "Counts 2x2 ft floor tiles when unsure of exact wall length."
+ },
+ {
+  "id": "P019",
+  "name": "Marco",
+  "age": 32,
+  "segment": "New flat owner (2BHK/3BHK possession)",
+  "income": 3005000,
+  "behaviour": "Livspace-burned researcher",
+  "behaviour_how": "Read negative Reddit/Google reviews about turnkey delays and unresponsive PMs; compares 3 quotes carefully.",
+  "objection": "Why shouldn't I just take the free AI idea to my local showroom/carpenter directly to avoid paying Chaukath's margin?",
+  "habit": "Checks reviews on Google Maps and Reddit before spending over ₹20,000."
+ },
+ {
+  "id": "P020",
+  "name": "Jasper",
+  "age": 28,
+  "segment": "New flat owner (2BHK/3BHK possession)",
+  "income": 1423000,
+  "behaviour": "Time-poor IT/corporate couple",
+  "behaviour_how": "Will pay a fair fee for predictable timelines, exact measurements, and one verified workflow.",
+  "objection": "Why shouldn't I just take the free AI idea to my local showroom/carpenter directly to avoid paying Chaukath's margin?",
+  "habit": "Shares room photos and quotes on WhatsApp with spouse/parents before approving."
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "id": "P002",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "After getting burned by Livspace delays, I don't trust any platform that promises local pros and showrooms without clear accountability for post-delivery warranty and service failures.",
+  "objection": "Who fixes a broken hinge, peeling laminate, or mismatched rug 3 months after delivery when the platform just takes a 10% cut and points fingers at the local vendor?",
+  "would_change_my_mind": "A binding, legally enforceable escrow service holding 30% of the payment for 6 months, backed by a direct, penalty-enforced 5-year workmanship guarantee from Chaukath itself.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 499,
+  "price_too_expensive": 499
+}
